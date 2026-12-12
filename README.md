@@ -25,6 +25,6 @@ Files
 Author
 
 Mayiel Yam Ziel
-my live server link: https//mayieldev.github.io/plp-week1-/
+my live server link: https://mayieldev.github.io/plp-week1-/
 
 GitHub: https://github.com/MayielDev
